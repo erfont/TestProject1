@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Cube
   - Wall
+  - Test
   layers:
   - Default
   - TransparentFX
